@@ -2,7 +2,7 @@
 
 This is not my work. This is just a backup copy for myself.
 
-Credit: https://github.com/Neet-Nestor/Telegram-Media-Downloader
+Credit: https://github.com/Neet-Nestor/Telegram-Media-Downloader / https://greasyfork.org/en/scripts/575704-telegram-media-downloader-optimized-enhanced
 
 ## JS Manager Supports
 - Chrome: Tampermonkey
